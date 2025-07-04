@@ -40,6 +40,7 @@ End-point for this operation:
 Responses will return standard codes.
 
 Response Code `200 OK`
+
 `{`
     `"object": "list",`
     `"count": 0,`
