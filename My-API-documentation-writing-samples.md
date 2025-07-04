@@ -30,9 +30,9 @@ As a dev using the Stripe API, you can:
 - create files
 
 ### Disputes
-You can use the Disputes Request to find out what disputes have been on the account...
+You can use the Disputes Request to view disputes on the account...
 
 `GET` operation is possible for this request.
 End-point for this operation: 
 
-`{{baseUrl}}/v1/exchange_rates/:rate_id`
+`{{baseUrl}}/v1/disputes`
