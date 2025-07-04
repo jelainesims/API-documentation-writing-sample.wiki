@@ -36,3 +36,14 @@ You can use the Disputes Request to view disputes on the account...
 End-point for this operation: 
 
 `{{baseUrl}}/v1/disputes`
+
+Responses will return standard codes.
+
+Response Code `200 OK`
+`{`
+    `"object": "list",`
+    `"count": 0,`
+    `"data": [],`
+    `"has_more": false,`
+    `"url": "/v1/disputes"`
+`}`
