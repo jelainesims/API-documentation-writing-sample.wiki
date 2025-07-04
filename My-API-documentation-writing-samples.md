@@ -17,7 +17,8 @@ e.g. it will begin with "Authorization: Bearer sk_test..."
 
 what are the requests you can use...
 what can you expect as a response...
-
+200 OK...
+400 Bad Request...
 
 ## Functionality
 What can one do using the Stripe API?
@@ -37,6 +38,7 @@ End-point for this operation:
 
 `{{baseUrl}}/v1/disputes`
 
+### Responses
 Responses will return standard codes.
 
 Response Code `200 OK`
@@ -48,3 +50,8 @@ Response Code `200 OK`
     `"has_more": false,`
     `"url": "/v1/disputes"`
 `}`
+
+
+#### Parameters:
+
+`parameter1` - this is when you should use it; type; optional/mandatory; do we have prefixed value; enter an example...
