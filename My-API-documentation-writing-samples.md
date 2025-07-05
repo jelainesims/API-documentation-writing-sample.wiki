@@ -31,7 +31,7 @@ As a dev using the Stripe API, you can:
 - create files
 
 ### Disputes
-You can use the Disputes Request to view disputes on the account...
+You can use the Disputes Request to view disputes on the Stripe account...
 
 `GET` operation is possible for this request.
 End-point for this operation: 
